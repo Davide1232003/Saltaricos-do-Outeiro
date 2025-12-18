@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8" />
+		<script src="Sócio.js"> 
+		</script>
+	</head>
+	<body>
+	<form>
+		<h2>Ficha Inscrição de Sócio</h2>
+		<fieldset>
+		<legend>Dados Pessoais</legend>
+			<label>*Nome </label>
+			<input name="campo" type="text" size="60" pattern="[A-Za-z]"/>
+			<label>*Data de Nascimento </label>
+			<input name="campo" type="date"/><br/><br/>
+			<label>*Telemóvel </label>
+			<input name="campo" type="tel" pattern="[0-9]{9}" maxlength="9" size="30"/>
+			<label>Email </label>
+			<input name="campo" type="email" size="30"/>
+			<label>*BI ou CC </label>
+			<input name="campo" type="text" size="30"/><br/><br/>
+			<label>*NIF </label>
+			<input name="campo" type="text" size="30" maxlength="9"/><br/><br/>
+			<label>*Morada </label>
+			<input name="campo" type="text" size="60"/><br/><br/>
+			<label>Código-Postal </label>
+			<input name="campo" type="text" size="30" pattern="[0-9]{4}-[0-9]{3}" placeholder="4660-567"/>
+			<label>Nacionalidade </label>
+			<input name="campo" type="text" size="30"/>
+			<label>Profissão </label>
+			<input name="campo" type="text" size="30"/><br/><br/>
+			<label>*Género </label><br/>
+			<input type="radio" name="idGROUP" value="item1"/>Masculino
+			<input type="radio" name="idGROUP" value="item2"/>Femenino<br/><br/>
+			<label>*Categoria de Sócio </label>
+				<input list="browsers">
+				<datalist id="browsers">
+				<option value="Sócio Fundador">
+				<option value="Sócio Honorário">
+				<option value="Chrome">
+				<option value="Opera">
+				</datalist><br/><br/>
+			<label>Modos de Pagamento de Quotas (12€ anuais) </label><br/>
+			<input type="radio" name="idGROUP" value="item1"/>Dinheiro<br/>
+			<input type="radio" name="idGROUP" value="item1"/>Transfeência Bancária<br/>
+			<input type="radio" name="idGROUP" value="item1"/>Pagemento Semestral<br/>
+			<input type="radio" name="idGROUP" value="item2"/>Pagamento Anual<br/><br/>
+			<label>*Aceito o regulamento do sócio, os seus termos e condições e autorizo o tratamento informático dos dados pessoais que estou prestes a fornecer.</label><br/><br/>
+			<label>Nota</label><br/>
+			<textarea rows="4" cols="30" placeholder="Escreva aqui..."></textarea><br/><br/>
+			<label>*Obrigatório preencher</label><br/><br/>
+			<button onclick="Submeter()">Submeter</button>
+		</fieldset>
+	</form>
+	</body>
+</html>

@@ -1,0 +1,259 @@
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+h1 {
+	margin-left: 10px;
+	animation-duration: 4s;
+	animation-name: slidein;
+}
+
+p {
+	font-size: 19px;
+}
+
+header {
+	background-color: #a2e6cc;
+	color: white;
+	height: 100px;
+	border-radius: 15px 15px 15px 15px;
+	box-shadow:5px 5px 5px 5px #d3d3d3;
+	width: 1100px;
+  	margin: 0 auto;
+  	margin-top: 15px;
+}
+
+header ul {
+    list-style-type: none;
+    padding: 0;
+	margin: 0;
+	float: right;
+	padding-top: 33px;
+	padding-right: 21px;
+}
+
+header ul li {
+    display: inline;
+	font-size: 19px;
+}
+
+header ul li a {
+    color: white;
+    padding: 6px;
+    display: inline-block;
+    text-decoration: none;
+}
+
+header ul a:hover{
+	background:white;
+	color:#a2e6cc;
+	border-color:white;
+	border-radius: 15px
+}
+
+img { 
+	float: left;
+	margin-right: 10px;
+	width: 300px; 
+	height: 100px;
+	padding-left: 21px;
+}
+
+#logo {
+	float: left;
+	margin-right: 10px;
+	width: 300px; 
+	height: 100px;
+	padding-left: 21px;
+	-webkit-transition: -webkit-transform .7s ease;
+	transition: transform .7s ease;
+}
+
+#logo:hover{ 
+	float: left;
+	margin-right: 10px;
+	width: 300px; 
+	height: 100px;
+	padding-left: 21px;
+	-webkit-transform: scale(1.1);
+	transform: scale(1.1);
+}
+
+#div1 {
+	border: 3px solid #a2e6cb;
+	border-radius: 15px 15px 15px 15px;
+	width: 1034px;
+ 	margin: 0 auto;
+  	margin-top: 50px;
+ 	margin-bottom: 10px;
+ 	padding: 15px 30px 25px 30px;
+  	box-shadow:5px 5px 5px 5px #d3d3d3; 
+}
+
+.Contactos { 
+	margin: 100px 0px 0px 25px;
+	width: 915px;
+	height: 200px;
+	display: flex;
+    justify-content: space-between;
+}
+
+.image-contactos {
+	margin-left: 80px;
+	text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.image-contactos1 {
+	width: 300px;
+	margin-left: 170px;
+	text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.image-contactos img {
+	max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+	width: 100%;
+	height: 100%;
+	-webkit-transition: -webkit-transform .7s ease;
+	transition: transform .7s ease;
+}
+
+.image-contactos1 img {
+	max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+	width: 100%;
+	height: 100%;
+	-webkit-transition: -webkit-transform .7s ease;
+	transition: transform .7s ease;
+}
+
+.image-contactos:hover img{
+   -webkit-transform: scale(1.2);
+   transform: scale(1.2);
+}
+
+.image-contactos1:hover img{
+   -webkit-transform: scale(1.1);
+   transform: scale(1.1);
+}
+
+.image-caption {
+    display: flex;
+    justify-content: space-between;
+}
+
+#imgcontactos {
+	width: 59px;
+	height: 59px;
+}
+
+.RedesSociais {
+	margin: 0;
+	display: flex;
+	justify-content: center;
+}
+
+#imgRedesSociais {
+	width: 49px;
+	height: 49px;
+	-webkit-transition: -webkit-transform .7s ease;
+	transition: transform .7s ease;
+}
+
+#imgRedesSociais:hover {
+	-webkit-transform: scale(1.2);
+	transform: scale(1.2);
+}
+
+#submenu{
+	margin: 0 50px 15px 50px;
+}
+
+#imglogo {
+	height:130px;
+	width: auto;
+}
+
+#h5primeiro {
+	margin-top: 0;
+	float: left;
+}
+
+#h5segundo {
+	margin-top: 0;
+	float: right;
+}
+#barra {
+	width: 1000px;
+}
+
+@keyframes slidein {
+  from {
+    margin-left: 10%;
+    width: 100%;
+  }
+
+  to {
+    margin-left: 1%;
+    width: 100%;
+  }
+}
+
+.Parceiros {
+	width: 1000px;
+  	margin: 0 auto;
+  	margin-top: 30px;
+  	padding: 0;
+	display: flex;
+	justify-content: space-between;
+}
+
+.image-parceiros {
+	margin-left: 20px;
+	text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.image-parceiros img {
+	-webkit-transition: -webkit-transform .7s ease;
+	transition: transform .7s ease;
+}
+
+.image-parceiros:hover img{
+   -webkit-transform: scale(1.2);
+   transform: scale(1.2);
+}
+
+#imgParceiros {
+	width: auto;
+	height: 60px;
+	margin: 10px 10px 10px 10px;
+}
+
+#imgParceiros1 {
+	width: auto;
+	height: 100px;
+	margin: 0px 10px 10px 10px;
+	padding-top: -60px;
+}

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	<link rel="stylesheet" type="text/css" href="homepage.css" />
+	<title> Saltaricos Do Outeiro </title>
+    <meta charset="UTF-8" />
+
+	</head>
+	
+	<div class="principal">
+		<body>
+			<div class="header1">
+			<a name="header"><header></a>
+			<a href="homepage.html"> <img id="logo" src="logoaolado.png"></a>
+			<ul>
+				<li><a href="associação.html" target="_self">Associação</a></li>
+				<li><a href="projetos.html" target="_self">Projetos</a></li>
+				<li><a href="eventos.html" target="_self"> Eventos</a></li>
+				<li><a href="orgãosSociais.html" target="_self">Órgãos Sociais</a></li>
+				<li><a href="contactos.html" target="_self">Contactos</a></li>
+			</ul>
+			</header>
+			</div>
+		
+			<!--SlideShow-->
+			<div class="slider">
+				<div class="slides">
+					<!--Radio Buttons-->
+					<input type="radio" name="radio-botao" id="radio1">
+					<input type="radio" name="radio-botao" id="radio2">
+					<input type="radio" name="radio-botao" id="radio3">
+					<input type="radio" name="radio-botao" id="radio4">
+					<!--FIM Radio Buttons-->
+					
+					<!--Imagens do Slide-->
+					<div class="slide first">
+						<img src="banner preto.jpg" width="1000px" height="500px">
+					</div>
+					<div class="slide">
+						<img src="todos.jpg" width="1000px" height="500px">
+					</div>
+					<div class="slide">
+						<img src="parque.jpg" width="1000px" height="500px">
+					</div>
+					<div class="slide">
+						<img src="espetáculo.jpg" width="1000px" height="500px">
+					</div>
+					<!--FIM Imagens do Slide-->
+						
+					<!--Navegação automática-->
+					<div class="navegação-auto">
+						<div class="auto-botao1"></div>
+						<div class="auto-botao2"></div>
+						<div class="auto-botao3"></div>
+						<div class="auto-botao4"></div>
+					</div>
+				</div>
+				<div class="manual-navegação">
+					<label for="radio1" class="botao-manual"></label>
+					<label for="radio2" class="botao-manual"></label>
+					<label for="radio3" class="botao-manual"></label>
+					<label for="radio4" class="botao-manual"></label>
+				</div>
+				<!--FIM Navegação automatica-->
+			</div>
+		
+			<script>
+			let count = 1;
+			document.getElementById("radio1").checked = true;
+
+			setInterval( function(){
+				nextImage();
+			}, 3000)
+
+			function nextImage(){
+				count++;
+				if(count>4){
+					count = 1;
+				}
+				
+				document.getElementById("radio"+count).checked = true;
+			}
+			</script>
+			
+			<div class="div1">
+				<h1>Queres tornar-te sócio dos Saltaricos do Outeiro?</h1>
+				<hr/>
+	
+				<p style="font-size: large;">O grupo <i>Saltaricos</i> conta com um grupo de associados diversificados em idade, género, origens e orientações culturais e sociais, formação académica, áreas de intervenção, interesses e motivações.<br/>
+				Ao tornares-te um associado, comprometes-te a participar ativamente nas Assembleias Gerais (AGs), sendo-te concedido o direito a votar em resoluções importantes da vida da organização, assim como a possibilidade de te candidatares a cargos dentro da Direção e outros Órgãos Sociais.</p>
+
+				<ul type="circle" style="font-size: large;">
+					<li>Queres usar o teu tempo livre a praticar voluntáriado?</li>
+					<li>Queres organizar e dinamizar novas atividades?</li>
+					<li>Queres contribuir para o desenvolvimento da comunidade?</li>
+					<li>Tens algum talento escondido? Vem surpreender-nos!</li>
+
+				</ul>
+
+				<p style="font-size: large;">Os teus deveres como sócio serão os seguintes:</p>
+				<ol style="font-size: large;">
+					<li>Honrar a Associação em todas as circunstâncias e contribuir quanto possível para o seu prestígio;</li>
+					<li>Possuir ética nas ações;</li>
+					<li>Satisfazer, pontualmente, as tuas quotas;</li>
+					<li>Assumir responsabilidade Social;</li>
+					<li>Defender, por todos os meios ao teu alcance, o património da Associação.</li>
+				</ol>
+
+				<p style="font-size: large;">Como sócio, terás direito a:</p>
+				<ul type="square" style="font-size: large;">
+					<li>Tomar parte nas AGs e participar na discussão dos assuntos de interesse para a Associação;</li>
+					<li>Descontos em merchandising selecionada;</li>
+					<li>Eventos exclusivos.</li>
+				</ul>
+			</div>
+			
+			<div class="sócio">
+			
+				<form>
+					<h1>Ficha Inscrição de Sócio</h1>
+					<hr/>
+					<fieldset id="fieldset1">
+					<div id="fieldset">
+						<label>*Nome </label>
+						<input id="labelsocio" name="campo" type="text" placeholder="Nome Completo" size="60" pattern="[A-Za-z]"/>
+						<label>*Data de Nascimento </label>
+						<input id="labelsocio" name="campo" type="date"/><br/><br/>
+						<label>*Telemóvel </label>
+						<input id="labelsocio" name="campo" type="tel" placeholder="9XXXXXXXX" pattern="[0-9]{9}" maxlength="9"/>
+						<label>Email </label>
+						<input id="labelsocio" name="campo" type="email" placeholder="oteuemail@dominio.lc"/><br><br>
+						<label>*BI ou CC </label>
+						<input id="labelsocio" name="campo" type="text" placeholder="XXXXXXXXX"/>
+						<label>*NIF </label>
+						<input id="labelsocio" name="campo" type="text" placeholder="XXXXXXXXX" maxlength="9"/><br/><br/>
+						<label>*Morada </label>
+						<input id="labelsocio" name="campo" type="text" maxlength="130"/>
+						<label>Código-Postal </label>
+						<input id="labelsocio" name="campo" type="text" size="20" pattern="[0-9]{4}-[0-9]{3}" placeholder="XXXX-XXX" maxlength="8"/><br><br>
+						<label>Nacionalidade </label>
+						<input id="labelsocio" name="campo" type="text" maxlength="30" />
+						<label>Profissão </label>
+						<input id="labelsocio" name="campo" type="text" maxlength="80" /><br/><br/>
+						<label>*Sexo </label><br/>
+						<input type="radio" name="idGROUP" value="item1"/>Masculino
+						<input type="radio" name="idGROUP" value="item2"/>Feminino<br/><br/>
+						<label>*Categoria de Sócio </label>
+							<input id="labelsocio" list="browsers" maxlength="15">
+							<datalist id="browsers">
+							<option value="Sócio Fundador">
+							<option value="Sócio Honorário">
+							<option value="Sócio Jovem">
+							</datalist><br/><br/>
+						<label>Modos de Pagamento de Quotas (12€ anuais) </label><br/><br/>
+						<input type="radio" name="idGROUP" value="item1"/>Dinheiro<br/><br>
+						<input type="radio" name="idGROUP" value="item1"/>Transferência Bancária<br/><br>
+						<input type="radio" name="idGROUP" value="item1"/>Pagamento Semestral<br/><br>
+						<input type="radio" name="idGROUP" value="item1"/>Pagamento Anual<br/><br/><br>
+						<label><b>Aceito o regulamento do sócio, os seus termos e condições, e autorizo o tratamento informático dos dados pessoais que estou prestes a fornecer.<b></label><br/><br/><br>
+						<label>Notas e observações</label><br/>
+						<textarea id="labelsocio" maxlength="1000" placeholder="Escreva aqui..."></textarea><br/><br/>
+						<label><b>*Obrigatório preencher</b></label><br/><br/><br/>
+						<button id="botao" onclick="Submeter()">Submeter</button>
+					</div>
+					</fieldset>
+				</form>
+			
+			</div>
+
+			<div class="mapa">
+			<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3000.1909591339618!2d-8.097892916651345!3d41.23939813122551!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd24be7effb983e1%3A0x60e47a142ac4df2b!2sRua%20D.%20Am%C3%A1lia%20Mota%2C%204600-720!5e0!3m2!1spt-PT!2spt!4v1703788523343!5m2!1spt-PT!2spt" width="520" height="400" style="border:0;" allowfullscreen="" loading="lazy" aria-hidden="false" tabindex="0"></iframe>
+				<form id="mensagem">
+					<h2>Tens alguma dúvida?</h2>
+					<label>Nome</label>
+					<input id="labelNome" name="campo" type="text"  pattern="[A-Za-z]"/><br/><br/>
+					<label>Email</label>
+					<input id="label" name="campo" type="email"/>
+					<label>Assunto</label>
+					<input id="label" name="campo" type="text"/><br/><br/>
+					<label>Escreva a sua mensagem</label><br/>
+					<textarea id="label1" rows="8" cols="69" maxlength="65255" placeholder="Escreva aqui..."></textarea>
+					<br/><br/><br/><br/>
+					<button id="botao" onclick="Submeter()">Submeter</button>
+				</form>
+			</div>
+
+			<div class="RedesSociais">
+				<a href="https://www.instagram.com/saltaricosdoouteiro/" target="blank"><img id="imgRedesSociais" src="insta.png"></a>
+				<a href="https://www.facebook.com/profile.php?id=100064501761757&locale=pt_PT" target="black"><img id="imgRedesSociais" src="facebook.png"></a>
+				<a href="https://mail.google.com/mail/u/0/#inbox?compose=CllgCHrjmjVRZJvbZhQwqhjPdZLqrJLsDtFdwMKrWHJnNllNVDLtJZhnQJqTSWrcmmMjQXGjbSq" target="black"><img id="imgRedesSociais" src="email.png"></a>
+			</div>
+
+			<br/><br/><br/><br/>
+
+
+			<div id="submenu">
+				<img id="imglogo" src="logosemfundocomprido.png" align="center">
+				<p align="center"><a id="Vtopo" href="#header"> Voltar ao topo </a></p>
+				<hr>
+				<h5 id="h5primeiro" align="center">Saltaricos do Outeiro é uma associação de jovens sediada na Freguesia de Salvador Do Monte.</h5>
+				<h5 id="h5segundo" align="center">Rua D. Amália Mota Nº196 Salvador do Monte (AMARANTE) 4600-721 SALVADOR DO MONTE</h5>
+			</div>
+		</body>
+	</div>
+	
+	
+
+</html>
